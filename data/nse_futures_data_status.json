@@ -1,57 +1,57 @@
 {
-  "updated_at_utc": "2026-12-04T21:38:52.466212+00:00",
-  "data_date": "2026-12-04",
+  "updated_at_utc": "2026-12-08T03:10:41.013839+00:00",
+  "data_date": "2026-12-07",
   "contract_master": {
     "filename": "latest_nse_fo_contract.csv.gz",
-    "bytes": 1927317,
-    "source_url": "https://nsearchives.nseindia.com/content/fo/NSE_FO_contract_04122026.csv.gz"
+    "bytes": 1934570,
+    "source_url": "https://nsearchives.nseindia.com/content/fo/NSE_FO_contract_07122026.csv.gz"
   },
   "udiff_bhavcopy": {
     "filename": "latest_nse_fo_bhavcopy.csv.zip",
-    "bytes": 1209798,
-    "source_url": "https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261204_F_0000.csv.zip"
+    "bytes": 1229126,
+    "source_url": "https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261207_F_0000.csv.zip"
   },
   "source": "https://nsearchives.nseindia.com/content/fo",
   "note": "Fetched directly from NSE static archive URLs. Current directional prediction model remains an underlying-cash proxy until futures-specific history is integrated.",
   "gift_nifty": {
     "status": "updated",
-    "data_date": "2026-12-03",
+    "data_date": "2026-12-04",
     "sessions": [
       {
-        "Date": "2026-12-03",
+        "Date": "2026-12-04",
         "Session": "Session 1",
         "Contract": "FUTIDXNIFTY29-DEC-2026",
-        "Open": 25908.0,
-        "High": 25941.5,
-        "Low": 25605.0,
-        "Close": 25755.0,
-        "Previous close": 25955.0,
-        "Change points": -200.0,
-        "Change %": -0.7705644384511654,
-        "Volume": 49810.0,
-        "Contracts traded": 49810.0,
-        "Turnover": 2567431999.0
+        "Open": 25736.0,
+        "High": 25909.5,
+        "Low": 25570.0,
+        "Close": 25835.5,
+        "Previous close": 25770.0,
+        "Change points": 65.5,
+        "Change %": 0.25417151726814124,
+        "Volume": 43333.0,
+        "Contracts traded": 43333.0,
+        "Turnover": 2235980282.0
       },
       {
-        "Date": "2026-12-03",
+        "Date": "2026-12-04",
         "Session": "Session 2",
         "Contract": "FUTIDXNIFTY29-DEC-2026",
-        "Open": 25908.0,
-        "High": 25941.5,
-        "Low": 25605.0,
-        "Close": 25770.0,
-        "Previous close": 25955.0,
-        "Change points": -185.0,
-        "Change %": -0.7127721055673281,
-        "Volume": 58224.0,
-        "Contracts traded": 58224.0,
-        "Turnover": 3000718058.0
+        "Open": 25736.0,
+        "High": 25951.5,
+        "Low": 25570.0,
+        "Close": 25886.5,
+        "Previous close": 25770.0,
+        "Change points": 116.5,
+        "Change %": 0.45207605743112145,
+        "Volume": 51297.0,
+        "Contracts traded": 51297.0,
+        "Turnover": 2648583838.0
       }
     ],
     "source_urls": {
-      "Session 1": "https://www1.nseix.com/api/content/daily_report/G_T_Bhavcopy_FO_031226.CSV",
-      "Session 2": "https://www1.nseix.com/api/content/daily_report/G_T1_Bhavcopy_FO_031226.CSV"
+      "Session 1": "https://www1.nseix.com/api/content/daily_report/G_T_Bhavcopy_FO_041226.CSV",
+      "Session 2": "https://www1.nseix.com/api/content/daily_report/G_T1_Bhavcopy_FO_041226.CSV"
     },
-    "archive_rows": 20
+    "archive_rows": 22
   }
 }
