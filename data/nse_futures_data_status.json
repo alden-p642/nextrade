@@ -1,15 +1,15 @@
 {
-  "updated_at_utc": "2026-12-10T04:35:20.995212+00:00",
-  "data_date": "2026-12-09",
+  "updated_at_utc": "2026-12-11T06:49:07.858340+00:00",
+  "data_date": "2026-12-10",
   "contract_master": {
     "filename": "latest_nse_fo_contract.csv.gz",
-    "bytes": 1947652,
-    "source_url": "https://nsearchives.nseindia.com/content/fo/NSE_FO_contract_09122026.csv.gz"
+    "bytes": 1948312,
+    "source_url": "https://nsearchives.nseindia.com/content/fo/NSE_FO_contract_10122026.csv.gz"
   },
   "udiff_bhavcopy": {
     "filename": "latest_nse_fo_bhavcopy.csv.zip",
-    "bytes": 1253440,
-    "source_url": "https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261209_F_0000.csv.zip"
+    "bytes": 1254328,
+    "source_url": "https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261210_F_0000.csv.zip"
   },
   "source": "https://nsearchives.nseindia.com/content/fo",
   "note": "Fetched directly from NSE static archive URLs. Current directional prediction model remains an underlying-cash proxy until futures-specific history is integrated.",
