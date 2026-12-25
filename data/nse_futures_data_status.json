@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T19:40:00.531433+00:00",
+  "updated_at_utc": "2026-12-25T19:28:02.422613+00:00",
   "data_date": "2026-12-24",
   "contract_master": {
     "filename": "latest_nse_fo_contract.csv.gz",
@@ -15,43 +15,43 @@
   "note": "Fetched directly from NSE static archive URLs. Current directional prediction model remains an underlying-cash proxy until futures-specific history is integrated.",
   "gift_nifty": {
     "status": "updated",
-    "data_date": "2026-12-23",
+    "data_date": "2026-12-24",
     "sessions": [
       {
-        "Date": "2026-12-23",
+        "Date": "2026-12-24",
         "Session": "Session 1",
         "Contract": "FUTIDXNIFTY29-DEC-2026",
-        "Open": 25545.5,
-        "High": 25573.0,
-        "Low": 25332.5,
-        "Close": 25488.0,
-        "Previous close": 25562.0,
-        "Change points": -74.0,
-        "Change %": -0.2894922150066505,
-        "Volume": 95238.0,
-        "Contracts traded": 95238.0,
-        "Turnover": 4846547700.0
+        "Open": 25583.0,
+        "High": 25599.0,
+        "Low": 25276.5,
+        "Close": 25304.5,
+        "Previous close": 25522.0,
+        "Change points": -217.5,
+        "Change %": -0.8522059399733563,
+        "Volume": 124860.0,
+        "Contracts traded": 124860.0,
+        "Turnover": 6337328225.0
       },
       {
-        "Date": "2026-12-23",
+        "Date": "2026-12-24",
         "Session": "Session 2",
         "Contract": "FUTIDXNIFTY29-DEC-2026",
-        "Open": 25545.5,
-        "High": 25573.0,
-        "Low": 25332.5,
-        "Close": 25522.0,
-        "Previous close": 25562.0,
-        "Change points": -40.0,
-        "Change %": -0.15648227838197323,
-        "Volume": 105330.0,
-        "Contracts traded": 105330.0,
-        "Turnover": 5360827926.0
+        "Open": 25583.0,
+        "High": 25599.0,
+        "Low": 25256.5,
+        "Close": 25364.5,
+        "Previous close": 25522.0,
+        "Change points": -157.5,
+        "Change %": -0.6171146461876028,
+        "Volume": 130212.0,
+        "Contracts traded": 130212.0,
+        "Turnover": 6608425540.0
       }
     ],
     "source_urls": {
-      "Session 1": "https://www1.nseix.com/api/content/daily_report/G_T_Bhavcopy_FO_231226.CSV",
-      "Session 2": "https://www1.nseix.com/api/content/daily_report/G_T1_Bhavcopy_FO_231226.CSV"
+      "Session 1": "https://www1.nseix.com/api/content/daily_report/G_T_Bhavcopy_FO_241226.CSV",
+      "Session 2": "https://www1.nseix.com/api/content/daily_report/G_T1_Bhavcopy_FO_241226.CSV"
     },
-    "archive_rows": 36
+    "archive_rows": 38
   }
 }
